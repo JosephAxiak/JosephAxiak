@@ -32,6 +32,12 @@ Transcribes job sheets into structured spreadsheet line items used for monthly c
 **Zoho Books audit assistant in Microsoft Teams — live pilot**  
 Audits newly created customer and vendor records, quotes, sales orders and purchase orders against operational context and guidance supplied by the accounts and logistics teams. Flags anomalies, communicates issues to the relevant person and proposes corrections. Currently being tested with accounts and logistics users, with a wider rollout planned for salespeople and other Zoho Books users.
 
+**Project materials dashboard — live**  
+Used by project engineers, logistics and warehousing to track materials taken for projects and materials installed. Integrates Zoho bills of quantities and stock allocation with committed, shipped, outstanding and invoiced quantities.
+
+**Tender Intelligence — live, with further team training planned**  
+Screens procurement opportunities and analyses tender documents, matching scope to company capabilities and supporting findings with source evidence. Routes relevant opportunities for human review and decision-making. Built with Python/FastAPI, document extraction, OpenAI integration, Microsoft Graph and Azure.
+
 ## Engineering focus
 
 - Integrating language and vision models into useful applications.
