@@ -16,8 +16,21 @@ AI-powered PDF document transcription, with multiple processing modes, a second 
 
 **Technologies:** JavaScript, Node.js/Express, Supabase/PostgreSQL, OpenAI and Anthropic APIs, and Stripe.
 
-### Tektraco internal tools
-Operational applications and integrations spanning opportunity management, document workflows and tender intelligence. My work connects business processes with Azure, SharePoint, Microsoft Graph and Zoho.
+### Tektraco operational tools
+
+I build and maintain internal applications that connect operational workflows with Azure, SharePoint, Microsoft Graph and Zoho Books.
+
+**Opportunity Manager — live**  
+Manages opportunities and costings, with automated uploads to Zoho Books through its API. Retrieves and links customer and vendor details, purchase orders, sales orders and estimates within the opportunity workflow.
+
+**CRM — in development, with live user testing**  
+A CRM being developed alongside Opportunity Manager. Selected functionality is already running and being tested by live users as development continues.
+
+**Job-sheet transcription — live**  
+Transcribes job sheets into structured spreadsheet line items used for monthly client invoicing, turning source documents into billing inputs.
+
+**Zoho Books audit assistant in Microsoft Teams — live pilot**  
+Audits newly created customer and vendor records, quotes, sales orders and purchase orders against operational context and guidance supplied by the accounts and logistics teams. Flags anomalies, communicates issues to the relevant person and proposes corrections. Currently being tested with accounts and logistics users, with a wider rollout planned for salespeople and other Zoho Books users.
 
 ## Engineering focus
 
